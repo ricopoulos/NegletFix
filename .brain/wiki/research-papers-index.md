@@ -1,6 +1,6 @@
 ---
 title: Research Papers Index
-last_updated: 2026-10-05
+last_updated: 2026-11-28
 confidence: MIXED
 sources:
   - RESEARCH_SUMMARY.md
@@ -22,6 +22,7 @@ sources:
   - 2026-08-13 PubMed + ClinicalTrials.gov refresh for DRIVE-study protocol PM-010, CTG-028..CTG-035, Paris/French local clinical context, Neuro-JEPA v3, and LMC2 IRON lead
   - 2026-09-25 PubMed + ClinicalTrials.gov refresh for PM-011..PM-012, CTG-036, two completed comparator trials, and HEMIANOTACS/Raffin attribution correction; docs/research/research-refresh-2026-09-25.md
   - 2026-10-05 PubMed mechanism watch PM-013 and CTG-037 registry refresh; docs/research/research-refresh-2026-10-05.md
+  - 2026-11-28 PubMed assessment/function/prognosis watch PM-014..PM-016; docs/research/research-refresh-2026-11-28.md
 ---
 
 # Research Papers Index
@@ -29,6 +30,12 @@ sources:
 Alphabetical catalog of every paper/study cited in the NegletFix project. Each entry lists the citation, DOI/URL (where available in source files), the key finding in 1-2 sentences, and which NegletFix module/decision it informs.
 
 Confidence applies to the paper's evidentiary weight for this specific project, not the paper itself. DOIs flagged `[CITATION NEEDED — verify]` are cited in source files but without a verifiable DOI in the available materials.
+
+## November 28 2026 additions
+
+- **PM-014:** [Redmond, Huxlin & Cavanaugh, ADAPT, PMID 43076493](https://pubmed.ncbi.nlm.nih.gov/43076493/), *Journal of Vision*, DOI `10.1167/jov.26.11.9`. Eye-tracker-controlled motion-discrimination perimetry in 18 occipital-stroke patients detected spared motion abilities in areas with very low standard perimetry sensitivity. Assessment-method lead only; not a Quest 2-equivalent measure or treatment result. Source: `docs/research/research-refresh-2026-11-28.md`.
+- **PM-015:** [Rowe et al., SEARCH economic evaluation, PMID 42961104](https://pubmed.ncbi.nlm.nih.gov/42961104/), *Clinical Rehabilitation*, DOI `10.1177/02692155261487459`. Visual scanning versus sham had a small, non-significant 26-week QALY difference. Functional/comparator context, not AV protocol evidence; the parent trial was early post-stroke. Source: November 28 research note.
+- **PM-016:** [Jindahra et al., prognosis modeling, PMID 43094624](https://pubmed.ncbi.nlm.nih.gov/43094624/), *Clinical Ophthalmology*, DOI `10.2147/OPTH.S627178`. Observational neural-network analysis of 38 patients and spontaneous recovery correlates. No individual prediction or treatment parameter should be inferred. Source: November 28 research note.
 
 ---
 

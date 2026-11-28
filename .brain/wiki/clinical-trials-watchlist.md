@@ -1,6 +1,6 @@
 ---
 title: Clinical Trials Watchlist
-last_updated: 2026-10-05
+last_updated: 2026-11-28
 confidence: HIGH registry status / MIXED protocol impact
 sources:
   - PubMed E-utilities live check 2026-06-11
@@ -13,6 +13,10 @@ sources:
   - ClinicalTrials.gov API live check 2026-08-13
   - ClinicalTrials.gov API and PubMed E-utilities live check 2026-09-25
   - ClinicalTrials.gov API and PubMed E-utilities live check 2026-10-05
+  - ClinicalTrials.gov API and PubMed E-utilities live check 2026-11-28
+  - docs/research/research-refresh-2026-11-28.md
+  - docs/research/clinical-trials-watchlist-2026-11-28.csv
+  - docs/research/research-monitor-2026-11-28.html
   - docs/research/research-refresh-2026-10-05.md
   - docs/research/clinical-trials-watchlist-2026-10-05.csv
   - docs/research/research-monitor-2026-10-05.html
@@ -30,13 +34,22 @@ sources:
 
 Registry-backed monitor for external evidence that could affect NegletFix. This page tracks clinical trials and active evidence leads; it is not a treatment recommendation and should not override the measurement-first Quest audiovisual protocol.
 
-Current structured source: `docs/research/clinical-trials-watchlist-2026-10-05.csv` (37 NCT records). The older snapshots below are retained as history.
+Current structured source: `docs/research/clinical-trials-watchlist-2026-11-28.csv` (38 NCT records). The older snapshots below are retained as history.
 
-Current human-readable research note: `docs/research/clinical-trials-watchlist-2026-10-05.md`.
+Current human-readable research note: `docs/research/clinical-trials-watchlist-2026-11-28.md`.
 
-Current static HTML monitor: `docs/research/research-monitor-2026-10-05.html`.
+Current static HTML monitor: `docs/research/research-monitor-2026-11-28.html`.
 
-Unified intake queue: `docs/research/source-queue-2026-05-25.csv` now includes 90 rows, including `PM-001..PM-013` and `CTG-001..CTG-037`. Source: `docs/research/research-refresh-2026-10-05.md`.
+Unified intake queue: `docs/research/source-queue-2026-05-25.csv` now includes 94 rows, including `PM-001..PM-016` and `CTG-001..CTG-038`. Source: `docs/research/research-refresh-2026-11-28.md`.
+
+### November 28 current state
+
+- `CTG-003` / [NCT05894434](https://clinicaltrials.gov/study/NCT05894434) is now recruiting at Wake Forest. It randomizes multisensory AV against auditory-only training and includes a chronic-hemianopia arm. The fixed-gaze, initial 45-degree stimulation is a research comparator, not a parameter transferable to the current Quest 2 task. No results are posted. Source: `docs/research/research-refresh-2026-11-28.md`, official registry API.
+- `CTG-008` and `CTG-025` are active but no longer recruiting; `CTG-011` and `CTG-035` completed without posted results. `CTG-038` / [NCT07959926](https://clinicaltrials.gov/study/NCT07959926) is a new uncontrolled early-stroke Prague pilot, ineligible for Eric's 2021 stroke by its 12-month window. Source: November 28 CSV/API.
+- `PM-014` / [ADAPT](https://pubmed.ncbi.nlm.nih.gov/43076493/) is an eye-tracker-controlled motion-discrimination assessment; it underlines why standard light-detection perimetry and motion discrimination must be separated. `PM-015` / [SEARCH economics](https://pubmed.ncbi.nlm.nih.gov/42961104/) found no significant QALY advantage versus sham. Neither shows a Quest treatment effect. Source: November 28 research note/PubMed.
+- `CTG-030` / [HEMIANOTACS](https://clinicaltrials.gov/study/NCT04043689) remains completed without posted registry results; AP-HP still says follow-up complete. No protocol change. Source: November 28 API and AP-HP page.
+
+---
 
 ### October 5 current state
 
